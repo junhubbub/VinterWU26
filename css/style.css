@@ -1,1 +1,3 @@
-/* Här skrivs all din CSS */
+.container {
+    display: flex;
+}
