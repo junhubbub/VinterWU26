@@ -1,3 +1,81 @@
 .container {
     display: flex;
+    justify-content:center;
+    flex-wrap: wrap;
+}
+
+body {
+    background: rgba(158, 35, 45, 1)
+
+}
+
+.card {
+    background-color: white;
+    width: 330px;
+    height: 500px;
+    margin: 10px;
+    border-radius: 11px;
+}
+
+.card-image {
+    background-color: black;
+    height: 220px;
+    margin-bottom: 15px;
+}
+
+.show-1 {
+    background-image:url(../img/ridethecyclone.png);
+    background-size: cover;
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+}
+
+
+.show-2 {
+    background-image:url(../img/romeoandjuliet.png);
+    background-size: cover;
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+}
+
+.show-3 {
+    background-image:url(../img/adollshouse.png);
+    background-size: cover;
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+}
+
+.show-4 {
+    background-image:url(../img/hamlet.png);
+    background-size: cover;
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+}
+
+.show-5 {
+    background-image:url(../img/hamilton.png);
+    background-size: cover;
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+}
+
+.show-6 {
+    background-image:url(../img/carrie.png);
+    background-size: cover;
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+}
+
+.show-7 {
+    background-image:url(../img/heathers.png);
+    background-size: cover;
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
+}
+
+.show-8 {
+    background-image:url(../img/beetlejuicemusical.png);
+    background-size: cover;
+    border-top-left-radius: 11px;
+    border-top-right-radius: 11px;
 }
